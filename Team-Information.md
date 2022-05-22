@@ -1,0 +1,6 @@
+| SR. NO. | STUDENT NAME | STUDENT USN |
+|---------|--------------|-------------|
+| 1 | ARFAAHUSSAIN | 01FE21BCS008 |
+| 2 | SINCHANA | 01FE21BCS034 |
+| 3 | CHINMAY | 01FE21BCS035 |
+| 4 | GANESH | 01FE21BEC014 | 
